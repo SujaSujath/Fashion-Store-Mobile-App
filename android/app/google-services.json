@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "257035083217",
+    "project_id": "loud-fashion",
+    "storage_bucket": "loud-fashion.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:257035083217:android:7bbde285abdf392c49d4f0",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA00vxRAtTUtOUX5hSxG-bZY2WE0W8fJXg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
